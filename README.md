@@ -123,7 +123,7 @@ online_food_delivery/
 ## 10. License
 
 This project is created for **educational purposes**.  
-You may add an MIT License or any other open-source license if required.
+
 
 ---
 
